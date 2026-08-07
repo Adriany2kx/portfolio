@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "namecom": {
+      "source": "hypersocialinc/namecom-cli",
+      "sourceType": "github",
+      "skillPath": "skills/namecom/SKILL.md",
+      "computedHash": "2b9c22d712aa04a47051106b8eb437f1d52f818246210b56f58c2c32fa098940"
+    }
+  }
+}

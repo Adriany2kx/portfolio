@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(code:*)",
+      "Bash(start http://localhost:5174)",
+      "Bash(start http://localhost:5175)",
+      "Bash(npm uninstall:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(start http://localhost:5177)",
+      "Bash(npx vercel:*)",
+      "Bash(npx namecom-cli:*)",
+      "Bash(aws:*)",
+      "Bash(gh --version:*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Languages": ["TypeScript", "JavaScript", "Python", "Java", "SQL", "HTML", "CSS"],
+  "Frameworks": ["React 19", "Node.js", "Express.js", "Prisma", "Socket.io", "SvelteKit", "Tailwind CSS"],
+  "Databases": ["PostgreSQL", "MySQL", "SQLite"],
+  "DevOps": ["GitHub Actions", "Docker", "DigitalOcean"],
+  "Tools": ["Git", "Postman", "Stripe", "Sentry", "PostHog"]
+}

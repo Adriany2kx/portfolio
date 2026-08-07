@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "mentorhub",
+    "name": "MentorHub",
+    "description": "Two-sided mentorship marketplace connecting mentees with professionals. Real-time messaging, Stripe payments, session booking, goal tracking, and admin panel. 90% test coverage, deployed to production.",
+    "tech": ["React 19", "TypeScript", "Express.js", "PostgreSQL", "Prisma", "Socket.io", "Stripe"],
+    "link": "https://mentorhub.app",
+    "github": "https://github.com/Adriany2kx/MentorHub",
+    "year": "2025"
+  },
+  {
+    "slug": "sms-alert",
+    "name": "SMS Alert Systems",
+    "description": "Natural disaster alert system for Cambodian communities. Accessible design for visually impaired users. Built for EWB Digital Challenge, aligned with UN SDG 11.",
+    "tech": ["SvelteKit", "Tailwind CSS", "Python", "PostgreSQL"],
+    "github": "https://github.com/Adriany2kx/Year2EWB",
+    "year": "2024"
+  },
+  {
+    "slug": "climate-action",
+    "name": "Climate Action Web App",
+    "description": "Responsive web application addressing UN SDG 13. Secure user registration, newsletter collection, interactive content. Team lead.",
+    "tech": ["HTML", "CSS", "JavaScript", "Node.js"],
+    "year": "2024"
+  },
+  {
+    "slug": "snack-sim",
+    "name": "Snack Catering Simulation",
+    "description": "Java simulation of campus catering operations. OOP patterns, inheritance, exception handling, file I/O. Architecture validated via UML class diagrams.",
+    "tech": ["Java", "OOP", "UML"],
+    "year": "2024"
+  }
+]
