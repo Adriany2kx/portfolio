@@ -16,18 +16,20 @@
       "GitHub Actions",
       "TypeScript"
     ],
-    "link": {
-      "label": "View the code",
-      "href": "https://github.com/Adriany2kx/MentorHub"
-    },
     "summary": "Mentorship platform, moved from DigitalOcean to AWS",
-    "shape": "cloud"
+    "shape": "cloud",
+    "links": [
+      {
+        "label": "View the code",
+        "href": "https://github.com/Adriany2kx/MentorHub"
+      }
+    ]
   },
   {
     "slug": "link-shortener",
     "name": "Link Shortener",
     "year": "2026",
-    "description": "Create short links that expire, and see how often they are used. It runs on one small, locked-down AWS server.",
+    "description": "Create short links that expire, and see how often they are used. I built it on one small, locked-down AWS server, then moved the live demo to Vercel.",
     "built": [
       "Managed the server with Terraform and ran the proxy, app and database in Docker.",
       "Closed the admin, analytics and metrics pages to the public internet.",
@@ -38,14 +40,21 @@
       "Terraform",
       "Docker",
       "PostgreSQL",
+      "Vercel",
       "TypeScript"
     ],
-    "link": {
-      "label": "Open the live demo",
-      "href": "https://shortener.13-49-44-57.sslip.io"
-    },
-    "summary": "Expiring links on one locked-down server",
-    "shape": "key"
+    "summary": "Expiring links, built on AWS and now on Vercel",
+    "shape": "key",
+    "links": [
+      {
+        "label": "Open the live demo",
+        "href": "https://links.adrian-nnaobi.com"
+      },
+      {
+        "label": "View the code",
+        "href": "https://github.com/Adriany2kx/link-shortener"
+      }
+    ]
   },
   {
     "slug": "serverless-pipeline",
@@ -65,7 +74,13 @@
       "TypeScript"
     ],
     "summary": "One stored result, even when events arrive twice",
-    "shape": "gear"
+    "shape": "gear",
+    "links": [
+      {
+        "label": "View the code",
+        "href": "https://github.com/Adriany2kx/serverless-event-pipeline"
+      }
+    ]
   },
   {
     "slug": "observability-stack",
@@ -85,7 +100,13 @@
       "TypeScript"
     ],
     "summary": "Traffic, errors and speed for a sample API",
-    "shape": "terminal"
+    "shape": "terminal",
+    "links": [
+      {
+        "label": "View the code",
+        "href": "https://github.com/Adriany2kx/observability-stack"
+      }
+    ]
   },
   {
     "slug": "kubernetes-homelab",
@@ -105,6 +126,12 @@
       "Linux"
     ],
     "summary": "Automated deployment and recovery practice",
-    "shape": "crate"
+    "shape": "crate",
+    "links": [
+      {
+        "label": "View the code",
+        "href": "https://github.com/Adriany2kx/kubernetes-homelab"
+      }
+    ]
   }
 ]

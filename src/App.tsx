@@ -47,7 +47,9 @@ function Project({ project, open, onOpen, onLook }: {
                 {project.built.map((item) => <li key={item}>{item}</li>)}
               </ul>
               <p className="mt-5 text-soft">{project.tech.join(', ')}</p>
-              {project.link && <a href={project.link.href} className="mt-4 inline-block py-2 underline decoration-slime decoration-[3px] underline-offset-[6px] hover:decoration-ink">{project.link.label}</a>}
+              <p className="mt-4 flex flex-wrap gap-x-7">
+                {project.links.map(({ label, href }) => <a key={href} href={href} className="py-2 underline decoration-slime decoration-[3px] underline-offset-[6px] hover:decoration-ink">{label}</a>)}
+              </p>
             </div>
           </div>
         </div>
