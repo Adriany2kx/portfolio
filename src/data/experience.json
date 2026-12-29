@@ -1,10 +1,14 @@
 [
   {
     "role": "Online Tutor",
-    "company": "MyTutor",
-    "location": "Remote",
-    "startDate": "Sep 2023",
-    "endDate": "Present",
-    "description": "One-to-one tutoring in Computer Science, Mathematics, and Science. All 6 students progressed from grade 6 to grade 8 within 6 months."
+    "place": "MyTutor, remote",
+    "dates": "2023 to present",
+    "description": "One-to-one tutoring in Computer Science, Mathematics and Science. All 6 students progressed from grade 6 to grade 8 within 6 months."
+  },
+  {
+    "role": "BSc Computer Science",
+    "place": "University of East Anglia",
+    "dates": "2023 to 2026",
+    "description": "First-class marks in my dissertation on MentorHub (70%), Secure Software Development (75%) and Database Systems (70%)."
   }
 ]

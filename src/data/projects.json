@@ -2,32 +2,109 @@
   {
     "slug": "mentorhub",
     "name": "MentorHub",
-    "description": "Two-sided mentorship marketplace connecting mentees with professionals. Real-time messaging, Stripe payments, session booking, goal tracking, and admin panel. 90% test coverage, deployed to production.",
-    "tech": ["React 19", "TypeScript", "Express.js", "PostgreSQL", "Prisma", "Socket.io", "Stripe"],
-    "link": "https://mentorhub.app",
-    "github": "https://github.com/Adriany2kx/MentorHub",
-    "year": "2025"
+    "year": "2025 to present",
+    "description": "A mentorship platform with messaging, bookings, payments and AI matching. After university I moved it from DigitalOcean to AWS.",
+    "built": [
+      "Defined the AWS setup in Terraform: containers, database, file storage, load balancer and secrets.",
+      "Automated releases, so each push to the main branch builds a Docker image and updates the live service.",
+      "Set up linting, builds and unit tests to run on every pull request."
+    ],
+    "tech": [
+      "AWS ECS",
+      "Terraform",
+      "Docker",
+      "GitHub Actions",
+      "TypeScript"
+    ],
+    "link": {
+      "label": "View the code",
+      "href": "https://github.com/Adriany2kx/MentorHub"
+    },
+    "summary": "Mentorship platform, moved from DigitalOcean to AWS",
+    "shape": "cloud"
   },
   {
-    "slug": "sms-alert",
-    "name": "SMS Alert Systems",
-    "description": "Natural disaster alert system for Cambodian communities. Accessible design for visually impaired users. Built for EWB Digital Challenge, aligned with UN SDG 11.",
-    "tech": ["SvelteKit", "Tailwind CSS", "Python", "PostgreSQL"],
-    "github": "https://github.com/Adriany2kx/Year2EWB",
-    "year": "2024"
+    "slug": "link-shortener",
+    "name": "Link Shortener",
+    "year": "2026",
+    "description": "Create short links that expire, and see how often they are used. It runs on one small, locked-down AWS server.",
+    "built": [
+      "Managed the server with Terraform and ran the proxy, app and database in Docker.",
+      "Closed the admin, analytics and metrics pages to the public internet.",
+      "Protected the public demo with creation limits, short expiry times and a list of allowed sites."
+    ],
+    "tech": [
+      "AWS EC2",
+      "Terraform",
+      "Docker",
+      "PostgreSQL",
+      "TypeScript"
+    ],
+    "link": {
+      "label": "Open the live demo",
+      "href": "https://shortener.13-49-44-57.sslip.io"
+    },
+    "summary": "Expiring links on one locked-down server",
+    "shape": "key"
   },
   {
-    "slug": "climate-action",
-    "name": "Climate Action Web App",
-    "description": "Responsive web application addressing UN SDG 13. Secure user registration, newsletter collection, interactive content. Team lead.",
-    "tech": ["HTML", "CSS", "JavaScript", "Node.js"],
-    "year": "2024"
+    "slug": "serverless-pipeline",
+    "name": "Serverless Pipeline",
+    "year": "2026",
+    "description": "Upload a small data file and get exactly one stored result, even if AWS delivers the same event more than once.",
+    "built": [
+      "Connected S3, SQS, Lambda and DynamoDB, and deployed them with AWS CDK.",
+      "Sent files that fail five times to a separate queue, where they can be inspected and replayed.",
+      "Tested the live version against duplicate events, overwritten files and invalid data."
+    ],
+    "tech": [
+      "AWS Lambda",
+      "SQS",
+      "DynamoDB",
+      "AWS CDK",
+      "TypeScript"
+    ],
+    "summary": "One stored result, even when events arrive twice",
+    "shape": "gear"
   },
   {
-    "slug": "snack-sim",
-    "name": "Snack Catering Simulation",
-    "description": "Java simulation of campus catering operations. OOP patterns, inheritance, exception handling, file I/O. Architecture validated via UML class diagrams.",
-    "tech": ["Java", "OOP", "UML"],
-    "year": "2024"
+    "slug": "observability-stack",
+    "name": "Observability Stack",
+    "year": "2026",
+    "description": "Monitoring for a sample API. It shows how much traffic arrives, which requests fail and how slow they are.",
+    "built": [
+      "Set up Prometheus, Grafana, Loki and Alertmanager to run together with Docker Compose.",
+      "Tracked a 99.9% availability target, with separate alerts for sudden and slow-building problems.",
+      "Tested the alert rules with simulated data instead of waiting days for real failures."
+    ],
+    "tech": [
+      "Prometheus",
+      "Grafana",
+      "Loki",
+      "Docker",
+      "TypeScript"
+    ],
+    "summary": "Traffic, errors and speed for a sample API",
+    "shape": "terminal"
+  },
+  {
+    "slug": "kubernetes-homelab",
+    "name": "Kubernetes Homelab",
+    "year": "In progress",
+    "description": "A home cluster for practising automated deployment and disaster recovery. The setup is written, and running the recovery drills is next.",
+    "built": [
+      "Designed deployments that Argo CD picks up automatically from Git.",
+      "Set up HTTPS inside the cluster with Traefik and cert-manager.",
+      "Planned backups away from the main machine, with steps for recovering a lost disk."
+    ],
+    "tech": [
+      "k3s",
+      "Argo CD",
+      "Helm",
+      "Traefik",
+      "Linux"
+    ],
+    "summary": "Automated deployment and recovery practice",
+    "shape": "crate"
   }
 ]

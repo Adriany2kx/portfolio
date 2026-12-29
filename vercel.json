@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:page(projects|experience|tools|thoughts|secret)", "destination": "/", "permanent": false }
+  ]
+}
