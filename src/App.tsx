@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import { Slime } from './components/Slime'
 import experience from './data/experience.json'
 import projects from './data/projects.json'
@@ -123,6 +124,7 @@ export default function App() {
       <footer className="mt-20 border-t border-ink pt-4">
         <a href="mailto:nnaobiadrian@gmail.com" className="link">nnaobiadrian@gmail.com</a>
       </footer>
+      <Analytics />
     </div>
   )
 }
